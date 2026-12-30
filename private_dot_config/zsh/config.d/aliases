@@ -1,16 +1,20 @@
 alias ll="ls -hl"
 alias m="more"
-alias e="$EDITOR"
+alias dmesg="sudo dmesg"
+alias psgrep="ps wax | grep -i $1"
 
 if [[ "$(which apt)" ]]; then
   alias apt="sudo apt"
+elif [[ "$(which pacman)" ]]; then
+  alias pacman="sudo pacman"
 fi
 
 if [[ "$(which nvim)" ]]; then
   alias nv=nvim
+  alias vi=nvim
 else
   alias nv=vim
   alias nvim=vim
 fi
 
-
+alias e="$EDITOR"

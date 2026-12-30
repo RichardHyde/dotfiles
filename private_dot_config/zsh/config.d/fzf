@@ -1,0 +1,4 @@
+if [[ -x /usr/bin/fzf ]]; then
+  source <(fzf --zsh)
+fi
+
