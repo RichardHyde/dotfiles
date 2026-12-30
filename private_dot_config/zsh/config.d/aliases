@@ -3,13 +3,13 @@ alias m="more"
 alias dmesg="sudo dmesg"
 alias psgrep="ps wax | grep -i $1"
 
-if [[ "$(which apt)" ]]; then
+if (( $+commands[apt] )); then
   alias apt="sudo apt"
-elif [[ "$(which pacman)" ]]; then
+elif (( $+commands[pacman] )); then
   alias pacman="sudo pacman"
 fi
 
-if [[ "$(which nvim)" ]]; then
+if (( $+commands[nvim] )); then
   alias nv=nvim
   alias vi=nvim
 else

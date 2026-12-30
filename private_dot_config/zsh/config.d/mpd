@@ -1,5 +1,5 @@
 # MPD daemon start (if no other user instance exists)
-if [[ "$(which mpd)" ]]; then
+if (( $+commands[mpd] )); then
   [ ! -s "${HOME}/.config/mpd/pid" ] && mpd
   mpc rescan
 fi
