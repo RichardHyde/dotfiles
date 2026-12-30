@@ -1,6 +1,0 @@
-if [[ -d $HOME/Library/Containers/com.bitwarden.desktop/Data/ ]]; then
-  export SSH_AUTH_SOCK=$HOME/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock
-elif [[ -d "${HOME}/.var/app/com.bitwarden.desktop" ]]; then
-  export SSH_AUTH_SOCK=${HOME}/.var/app/com.bitwarden.desktop/.bitwarden-ssh-agent.sock
-fi
-
