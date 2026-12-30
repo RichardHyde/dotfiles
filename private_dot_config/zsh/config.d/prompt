@@ -1,0 +1,6 @@
+
+if [[ "$LC_TERMINAL" == "iTerm2" ]]; then
+  export prompt_char=
+fi
+
+

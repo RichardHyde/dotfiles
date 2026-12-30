@@ -1,0 +1,5 @@
+if [[ -x '/Applications/TerminalWidget.app/Contents/MacOS/TerminalWidget' ]]; then
+  terminal-widget() {
+    '/Applications/TerminalWidget.app/Contents/MacOS/TerminalWidget' "$@"
+  }
+fi

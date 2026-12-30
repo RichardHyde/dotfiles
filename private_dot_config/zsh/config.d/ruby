@@ -1,0 +1,8 @@
+if [[ -d '${HOME}/.rbenv/bin' ]]; then
+  set_ruby () {
+    path+=(${HOME}/.rbenv/bin)
+    export path
+
+    eval "$(rbenv init -)"
+  }
+fi
